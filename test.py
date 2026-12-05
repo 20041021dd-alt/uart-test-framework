@@ -1,0 +1,4 @@
+# 我的第一帧数据
+frame = [0xAA, 0x04, 0x01, 0x5A, 0x5F, 0x55]
+print("帧内容：", frame)
+print("帧长度：", len(frame))
